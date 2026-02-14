@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polymarket Trading Bot API - Automate your predictions</title>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #ededed;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            width: 100%;
+            max-width: 800px;
+            padding: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        nav a {
+            color: #888;
+            text-decoration: none;
+            margin-left: 1rem;
+            font-size: 0.9rem;
+        }
+        main {
+            max-width: 800px;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            letter-spacing: -0.05rem;
+            margin-bottom: 1rem;
+        }
+        .subtitle {
+            color: #888;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .code-block {
+            background-color: #1a1a1a;
+            padding: 1rem;
+            border-radius: 8px;
+            font-family: monospace;
+            margin-bottom: 2rem;
+            display: inline-block;
+        }
+        .cta-buttons a {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            margin: 0 0.5rem;
+        }
+        .btn-primary {
+            background-color: #ededed;
+            color: #000;
+        }
+        .btn-secondary {
+            border: 1px solid #333;
+            color: #ededed;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+            text-align: left;
+        }
+        .feature h3 {
+            margin-bottom: 0.5rem;
+        }
+        .feature p {
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">polymarket-api</div>
+        <nav>
+            <a href="#">docs</a>
+            <a href="#">pricing</a>
+            <a href="#">blog</a>
+            <a href="#">Log in</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Programmable trading infrastructure for Polymarket.</h1>
+        <p class="subtitle">Execute trades, monitor positions, and manage liquidity programmatically. Real-time updates via webhooks.</p>
+        
+        <div class="code-block">
+            $ npm install polymarket-bot-api
+        </div>
+
+        <div class="cta-buttons">
+            <a href="#" class="btn-primary">Read the docs</a>
+            <a href="#" class="btn-secondary">view on GitHub</a>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Unified API</h3>
+                <p>Access all Polymarket order books through a single, clean JSON API. No more wrestling with direct contract calls.</p>
+            </div>
+            <div class="feature">
+                <h3>Real-time Webhooks</h3>
+                <p>Get notified of price moves, order fills, and market resolutions instantly. Low-latency data delivered to your endpoint.</p>
+            </div>
+            <div class="feature">
+                <h3>Automated Liquidity</h3>
+                <p>Deploy market-making strategies with ease. Our API handles the heavy lifting of order management and balancing.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
